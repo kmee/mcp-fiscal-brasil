@@ -65,7 +65,7 @@ dependencies = [
     "uvicorn>=0.42.0",
     "brazilfiscalreport==1.0.0",
     "signxml>=4.5.1",
-    "cryptography>=48.0.1",
+    "cryptography>=50.0.0",
 ]
 
 [project.optional-dependencies]
